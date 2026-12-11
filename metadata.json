@@ -1,0 +1,6 @@
+{
+  "name": "تواصل مع أشخاص حقيقيين",
+  "description": "صفحة هبوط تعريفية متجاوبة باللغة العربية لتطبيق التواصل والمحادثات الفورية واكتشاف أشخاص جدد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
